@@ -183,7 +183,10 @@ export default function Home() {
       </section>
 
       <footer>
-        <div><span className="wordmark-mark" aria-hidden="true">✦</span><strong>The Practice Commons</strong></div>
+        <div className="footer-brand">
+          <div><span className="wordmark-mark" aria-hidden="true">✦</span><strong>The Practice Commons</strong></div>
+          <span className="footer-credit">Created by MAPS Lab and Dr. Sandy Rao.</span>
+        </div>
         <p>A shared place for stories, questions, and learning from the complexity of real life.</p>
         <a href="#top">Back to the beginning ↑</a>
       </footer>

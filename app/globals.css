@@ -163,7 +163,9 @@ h1 { max-width: 790px; margin-bottom: 28px; font-family: Georgia, "Times New Rom
 .contribute-steps p { margin: 0; font-size: 15px; line-height: 1.65; }
 
 footer { display: grid; grid-template-columns: 1fr 1fr auto; align-items: center; gap: 40px; padding: 50px clamp(24px, 5vw, 76px); background: #182b25; color: var(--paper); }
-footer > div { display: flex; align-items: center; font-family: Georgia, serif; font-size: 18px; }
+.footer-brand { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.footer-brand > div { display: flex; align-items: center; font-family: Georgia, serif; font-size: 18px; }
+.footer-credit { color: rgba(251,247,234,.7); font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
 footer p { margin: 0; max-width: 470px; color: rgba(251,247,234,.62); font-size: 13px; line-height: 1.5; }
 footer a { font-size: 12px; text-underline-offset: 5px; }
 
